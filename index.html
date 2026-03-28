@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parceiro do Comércio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family:'Poppins', sans-serif; }
+
+    body { background:#0f172a; color:#e5e7eb; }
+
+    nav {
+      display:flex;
+      justify-content:space-between;
+      padding:20px;
+      background:#020617;
+      position:sticky;
+      top:0;
+    }
+
+    nav a {
+      color:#e5e7eb;
+      text-decoration:none;
+      margin:0 10px;
+      font-size:0.9rem;
+    }
+
+    header {
+      background: linear-gradient(135deg, #020617, #1e3a8a);
+      padding:80px 20px;
+      text-align:center;
+    }
+
+    header h1 { font-size:2.8rem; }
+    header p { margin-top:10px; opacity:0.9; }
+
+    .btn {
+      display:inline-block;
+      margin-top:25px;
+      padding:12px 25px;
+      background:#1e3a8a;
+      color:white;
+      border-radius:30px;
+      text-decoration:none;
+    }
+
+    section { padding:70px 20px; max-width:1000px; margin:auto; }
+
+    h2 { text-align:center; margin-bottom:30px; color:#60a5fa; }
+
+    .cards {
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+    }
+
+    .card {
+      background:#020617;
+      padding:20px;
+      border-radius:15px;
+      box-shadow:0 5px 20px rgba(0,0,0,0.4);
+      border:1px solid rgba(255,255,255,0.05);
+    }
+
+    .steps {
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+      gap:20px;
+      text-align:center;
+    }
+
+    .step {
+      background:#020617;
+      padding:20px;
+      border-radius:10px;
+    }
+
+    footer {
+      background:#020617;
+      text-align:center;
+      padding:20px;
+      border-top:1px solid rgba(255,255,255,0.05);
+    }
+
+    .highlight { color:#60a5fa; font-weight:bold; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div><strong>Parceiro do Comércio</strong></div>
+  <div>
+    <a href="#sobre">Sobre</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#planos">Planos</a>
+    <a href="#contato">Contato</a>
+  </div>
+</nav>
+
+<header>
+  <h1>Parceiro do Comércio</h1>
+  <p>Consultoria empresarial para organizar sua gestão, aumentar seus lucros e fortalecer seu negócio</p>
+  <a href="#contato" class="btn">Fale conosco</a>
+</header>
+
+<section id="sobre">
+  <h2>Sobre Nós</h2>
+  <p style="text-align:center; max-width:850px; margin:auto;">
+    A <strong>Parceiro do Comércio – Consultoria Empresarial</strong> foi criada para apoiar pequenos empreendedores que desejam organizar seus negócios, aumentar seus resultados e tomar decisões com mais segurança.
+  </p>
+
+  <p style="text-align:center; max-width:850px; margin:20px auto 0;">
+    Sabemos que, no dia a dia, muitos empresários enfrentam dificuldades com controle financeiro, organização de estoque e estratégias de vendas. Por isso, oferecemos um serviço prático, direto e adaptado à realidade de cada cliente, sem complicações.
+  </p>
+
+  <p style="text-align:center; max-width:850px; margin:20px auto 0;">
+    Nosso compromisso é trazer clareza, organização e crescimento para o seu negócio, com acompanhamento próximo e soluções que realmente funcionam na prática.
+  </p>
+</section>
+
+<section id="servicos">
+  <h2>Serviços</h2>
+  <p style="text-align:center; max-width:800px; margin:auto 0 40px;">
+    Nossos serviços são pensados para resolver os principais desafios enfrentados por pequenos negócios, de forma simples e eficiente.
+  </p>
+
+  <div class="cards">
+    <div class="card" onclick="toggleServico(this)">
+      <strong>Organização Financeira</strong>
+      <div class="detalhe">
+        <p>Organizamos o controle de caixa da sua empresa, ajudando você a entender exatamente quanto entra, quanto sai e qual é o seu lucro real. Isso permite tomar decisões mais seguras e evitar prejuízos.</p>
+      </div>
+    </div>
+
+    <div class="card" onclick="toggleServico(this)">
+      <strong>Controle de Estoque</strong>
+      <div class="detalhe">
+        <p>Implementamos métodos simples para controlar seu estoque, evitando perdas, desperdícios e falta de produtos, garantindo mais eficiência no seu negócio.</p>
+      </div>
+    </div>
+
+    <div class="card" onclick="toggleServico(this)">
+      <strong>Aumento de Vendas</strong>
+      <div class="detalhe">
+        <p>Trabalhamos melhorias no atendimento, organização do ambiente e estratégias práticas para aumentar suas vendas e melhorar a experiência do cliente.</p>
+      </div>
+    </div>
+
+    <div class="card" onclick="toggleServico(this)">
+      <strong>Marketing Digital</strong>
+      <div class="detalhe">
+        <p>Auxiliamos na divulgação do seu negócio, principalmente nas redes sociais, ajudando a atrair novos clientes e fortalecer sua presença no mercado.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="planos">
+  <h2>Planos de Consultoria</h2>
+  <div class="cards">
+
+    <div class="card" onclick="togglePlano(this)">
+      <span class="highlight">Plano Inicial</span><br><br>
+      Ideal para diagnóstico do negócio.
+      <div class="detalhe">
+        <p>Análise completa da empresa, identificação de problemas e entrega de um plano de ação simples para melhoria imediata.</p>
+        <a href="#contato" class="btn">Agendar Consulta</a>
+      </div>
+    </div>
+
+    <div class="card" onclick="togglePlano(this)">
+      <span class="highlight">Plano Mensal</span><br><br>
+      Acompanhamento contínuo.
+      <div class="detalhe">
+        <p>Suporte mensal com acompanhamento de resultados, ajustes estratégicos e melhoria contínua do negócio.</p>
+        <a href="#contato" class="btn">Agendar Consulta</a>
+      </div>
+    </div>
+
+    <div class="card" onclick="togglePlano(this)">
+      <span class="highlight">Consultoria Personalizada</span><br><br>
+      Soluções específicas.
+      <div class="detalhe">
+        <p>Atendimento personalizado conforme a necessidade do cliente, focado em resolver problemas específicos.</p>
+        <a href="#contato" class="btn">Agendar Consulta</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<style>
+.detalhe {
+  max-height: 0;
+  overflow: hidden;
+  transition: 0.4s ease;
+  margin-top:10px;
+}
+
+.card.ativo .detalhe {
+  max-height: 200px;
+}
+</style>
+
+<script>
+function togglePlano(element) {
+  // Fecha todos os outros planos
+  document.querySelectorAll('#planos .card').forEach(card => {
+    if (card !== element) card.classList.remove('ativo');
+  });
+
+  // Alterna apenas o clicado
+  element.classList.toggle('ativo');
+}
+function toggleServico(element) {
+  document.querySelectorAll('#servicos .card').forEach(card => {
+    if (card !== element) card.classList.remove('ativo');
+  });
+  element.classList.toggle('ativo');
+}
+
+function togglePasso(element) {
+  document.querySelectorAll('.step').forEach(step => {
+    if (step !== element) step.classList.remove('ativo');
+  });
+  element.classList.toggle('ativo');
+}
+</script>
+
+<section>
+  <h2>Como Funciona</h2>
+  <p style="text-align:center; max-width:800px; margin:auto 0 40px;">
+    Nosso processo é simples, transparente e focado em resultados. Cada etapa é pensada para entender o seu negócio e aplicar melhorias reais.
+  </p>
+
+  <div class="steps">
+    <div class="step" onclick="togglePasso(this)">
+      <strong>1. Análise</strong>
+      <div class="detalhe">
+        <p>Realizamos uma avaliação completa do seu negócio, entendendo como ele funciona atualmente e identificando os principais pontos de atenção.</p>
+      </div>
+    </div>
+
+    <div class="step" onclick="togglePasso(this)">
+      <strong>2. Diagnóstico</strong>
+      <div class="detalhe">
+        <p>Identificamos os problemas que estão impactando seus resultados, como falhas na gestão, desperdícios ou falta de controle.</p>
+      </div>
+    </div>
+
+    <div class="step" onclick="togglePasso(this)">
+      <strong>3. Solução</strong>
+      <div class="detalhe">
+        <p>Aplicamos soluções práticas e personalizadas, focadas em organizar o negócio e melhorar o desempenho de forma eficiente.</p>
+      </div>
+    </div>
+
+    <div class="step" onclick="togglePasso(this)">
+      <strong>4. Acompanhamento</strong>
+      <div class="detalhe">
+        <p>Acompanhamos a evolução do negócio, ajustando estratégias sempre que necessário para garantir resultados consistentes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contato">
+  <h2>Contato</h2>
+  <p style="text-align:center;">Entre em contato para mais informações.</p>
+
+  <div style="text-align:center; display:flex; justify-content:center; gap:15px; flex-wrap:wrap; margin-top:20px;">
+    
+    <a href="https://wa.me/5599999999999" class="btn">WhatsApp</a>
+
+    <a href="https://instagram.com/seuusuario" target="_blank" class="btn">
+      Instagram
+    </a>
+
+    <a href="mailto:seuemail@gmail.com" class="btn">
+      Email
+    </a>
+
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Parceiro do Comércio</p>
+</footer>
+
+</body>
+</html>
